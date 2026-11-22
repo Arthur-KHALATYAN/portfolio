@@ -229,6 +229,36 @@ h1 {
   grid-template-columns: repeat(4, 1fr);
 }
 
+.carte.carte-vedette {
+  grid-column: 1 / -1;
+  border-color: var(--vert);
+}
+
+.liste-tech {
+  margin: 12px 0;
+}
+
+.liste-tech li {
+  color: var(--texte-2);
+  font-size: 0.9rem;
+  padding-left: 18px;
+  position: relative;
+}
+
+.liste-tech li::before {
+  content: '▹';
+  color: var(--vert);
+  position: absolute;
+  left: 0;
+}
+
+.lien-projet {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
 .carte {
   background: var(--carte);
   border: 1px solid var(--bordure);
